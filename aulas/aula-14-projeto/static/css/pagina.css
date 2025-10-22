@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 20px;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ddd;
+  }
+  
+  h1 {
+    font-size: 85px;
+    margin: 50px;
+    font-family: 'Punk Typewriter', tahoma;
+    color:#396142;
+  }
+  
+  h2 {
+    font-size: 30px;
+    margin: 15px;
+    font-family: 'JuliusSansOne';
+    color:#396142;
+  }
+
+  div {
+    font-size: 18px;
+    margin: 2px;
+    font-family: 'Montserrat';
+    color:#4b4258;
+  }
+  form {
+    display: grid;
+    grid-template-columns: 3fr 3fr;
+    gap: 250px;
+  }
+  
+  .full {
+    grid-column: 10 / -10;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  input[type="text"],
+  input[type="date"],
+  input[type="time"],
+  input[type="tel"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  button,
+  .small-btn {
+    padding: 8px 12px;
+    margin-top: 5px;
+    border: none;
+    background-color: #67a16f;
+    color: rgb(0, 0, 0);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .small-btn {
+    background-color: #6c757d;
+  }
+  
+  button:hover,
+  .small-btn:hover {
+    background-color: #ffffff;
+  }
+  
+  .controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .controls .danger {
+    background-color: #dc3545;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    font-size: 14px;
+  }
+  
+  th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #396142;
+  }
+  
+  tr.selected {
+    background-color: #e7f1ff;
+  }
+  
+  @media (max-width: 600px) {
+    form {
+      grid-template-columns: 1fr;
+    }
+  
+    .controls {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
